@@ -84,6 +84,16 @@ sap.ui.define([
 						"http://localhost:8085/index.html",
 						"https://mindtek-ltd.com/supplier-registration/"
 					)
+				},
+				{
+					key: "wizard",
+					titleKey: "portfolioWizardTitle",
+					benefitKey: "portfolioWizardBenefit",
+					floorplanKey: "portfolioWizardFloorplan",
+					url: this._showcaseUrl(
+						"http://localhost:8087/index.html",
+						"https://mindtek-ltd.com/production-order-wizard/"
+					)
 				}
 			];
 
