@@ -28,7 +28,8 @@ const LOCAL_DEMOS = [
 	"http://localhost:8083/index.html",
 	"http://localhost:8084/index.html",
 	"http://localhost:8086/index.html",
-	"http://localhost:8085/index.html"
+	"http://localhost:8085/index.html",
+	"http://localhost:8087/index.html"
 ];
 
 const results = [];
@@ -391,7 +392,8 @@ async function main() {
 			"https://mindtek-ltd.com/sales-overview/",
 			"https://mindtek-ltd.com/purchaseorder-worklist/",
 			"https://mindtek-ltd.com/warehouse-cockpit/",
-			"https://mindtek-ltd.com/supplier-registration/"
+			"https://mindtek-ltd.com/supplier-registration/",
+			"https://mindtek-ltd.com/production-order-wizard/"
 		].every(function (url) { return portfolio.indexOf(url) !== -1; }),
 		"");
 
